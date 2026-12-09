@@ -9,12 +9,14 @@ Datos facilitados por el usuario (categorías de la app del banco). No está cla
 | Restaurantes | 142 | 167 | 193 | 167 |
 | Transferencias | 119 | 232 | 118 | 156 |
 | Alimentación/supermercado | 153 | 204 | 65 | 141 |
-| Transporte | 247 | 218 | — | 155 |
-| Servicios | 98 | 168 | — | 89 |
-| Salud | — | 22 | — | 7 |
-| **Suma de categorías** | **1.035** | **1.515** | **806** | **1.119** |
+| Transporte | 247 | 218 | 65 | 177 |
+| Servicios | 98 | 168 | 50 | 105 |
+| Salud | — | 22 | 33 | 18 |
+| Viajes / facturas | — | — | 74 | 25 |
+| **Total** | **1.035** | **1.515** | **1.027** | **1.192** |
 
-- Noviembre: el usuario indica 1.027 € de total; las categorías listadas suman 806 € (faltan ~221 €).
+- Noviembre cuadrado con los datos añadidos (transporte 65, viaje 63, servicios 50, salud 33, facturas 11).
+- Pendiente: qué son "transferencias" y "entretenimiento".
 - Gasto discrecional (compras + entretenimiento + restaurantes + transferencias): ~727 €/mes de media.
 - Conclusión: el gasto variable (~1.100–1.200 €/mes) absorbe casi exactamente el excedente tras renting y gasolina (~1.185 €/mes). No son gastos invisibles: son categorías identificadas sin límite.
 
