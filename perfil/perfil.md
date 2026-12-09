@@ -4,7 +4,7 @@
 
 | Campo | Valor | Última actualización |
 |---|---|---|
-| Edad / horizonte temporal | | |
+| Edad / horizonte temporal | 21 años | 2026-12-09 |
 | Situación familiar | Sin pareja con economía compartida ni personas a cargo | 2026-12-09 |
 | Residencia fiscal | España (por defecto) | |
 | Ingresos netos mensuales y estabilidad | ~1.540–1.580 €/mes en 12 pagas (estimado; confirmar con 1ª nómina). Bruto 23.000 €/año (antes 20.000 €). Contrato indefinido, intención de permanencia larga | 2026-12-09 |
@@ -16,5 +16,5 @@
 | Pérdida máxima asumible sin cambiar de vida | | |
 | Horas semanales disponibles | | |
 | Habilidades | Informática, programación, sistemas | |
-| Experiencia previa en inversión / negocio | | |
-| Objetivos a 1, 5 y 10 años | | |
+| Experiencia previa en inversión / negocio | Invirtió en S&P 500 (Trade Republic) y lo retiró (motivo por aclarar). Conocimientos básicos de trading. Gastó ahorros previos en los últimos meses | 2026-12-09 |
+| Objetivos a 1, 5 y 10 años | Principal: entrada de un piso (no necesariamente para vivir; interés en inversión inmobiliaria). Plazo por definir | 2026-12-09 |
