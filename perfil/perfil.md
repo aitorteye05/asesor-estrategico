@@ -7,7 +7,7 @@
 | Edad / horizonte temporal | 21 años | 2026-12-09 |
 | Situación familiar | Sin pareja con economía compartida ni personas a cargo | 2026-12-09 |
 | Residencia fiscal | España – Catalunya (Viladecans, Baix Llobregat) | 2026-12-09 |
-| Ingresos netos mensuales y estabilidad | ~1.540–1.580 €/mes en 12 pagas (estimado; confirmar con 1ª nómina). Bruto 23.000 €/año (antes 20.000 €). Contrato indefinido, intención de permanencia larga | 2026-12-09 |
+| Ingresos netos mensuales y estabilidad | ~1.540–1.580 €/mes en 12 pagas (estimado; confirmar con 1ª nómina). Bruto 23.000 €/año (antes 20.000 €). Contrato indefinido desde ~nov 2026, intención de permanencia larga; sin revisión salarial pactada; abierto a ofertas | 2026-12-09 |
 | Gastos fijos mensuales | Renting Ford Puma 315 €/mes todo incluido (36 meses, desde mar/abr 2026, fin ~mar/abr 2029) + gasolina 50–70 €/mes. Vive con sus padres sin aportar. Gastos variables sin cuantificar | 2026-12-09 |
 | Colchón de emergencia (meses de gastos) | 0 € | 2026-12-09 |
 | Deudas (tipo, importe, interés) | Ninguna (el renting es un gasto, no una deuda, pero obliga hasta que acabe el contrato) | 2026-12-09 |
@@ -16,6 +16,6 @@
 | Pérdida máxima asumible sin cambiar de vida | | |
 | Patrón de gasto | Ocio social (cenas, Bizums, Cabify, discotecas) + PS5 (juegos y complementos) ≈ 500–550 €/mes. Sin apuestas | 2026-12-09 |
 | Horas semanales disponibles | 10–15 h (además de trabajo y universidad) | 2026-12-09 |
-| Habilidades | Técnico IT único de 3 fábricas (multinacional industrial, Catalunya): Active Directory, soporte de puesto, algo de cloud. CFGS Ciberseguridad. Cursando Ingeniería Informática | 2026-12-09 |
+| Habilidades | Técnico IT único de 3 fábricas (multinacional industrial, Catalunya): Active Directory, soporte de puesto, algo de cloud. CFGS Ciberseguridad. Cursando Ingeniería Informática (96/240 ECTS; ~30 ECTS/año → fin estimado ~2031) | 2026-12-09 |
 | Experiencia previa en inversión / negocio | Invirtió en S&P 500 (Trade Republic); lo vendió todo al cambiarse a Revolut y no reinvirtió (venta en 2023–2024, ~100 € o menos, no declarada; revisar informe fiscal de TR). Conocimientos básicos de trading. Gastó ahorros previos en los últimos meses | 2026-12-09 |
 | Objetivos a 1, 5 y 10 años | Principal: comprar su VIVIENDA HABITUAL (confirmado). Inversión inmobiliaria, más adelante. Horizonte orientativo: al acabar el renting (~abr 2029) | 2026-12-09 |
