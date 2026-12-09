@@ -15,7 +15,7 @@
 | Capital disponible para nuevos proyectos | 0 € (parte de cero) | 2026-12-09 |
 | Pérdida máxima asumible sin cambiar de vida | | |
 | Patrón de gasto | Ocio social (cenas, Bizums, Cabify, discotecas) + PS5 (juegos y complementos) ≈ 500–550 €/mes. Sin apuestas | 2026-12-09 |
-| Horas semanales disponibles | | |
-| Habilidades | Informática, programación, sistemas | |
+| Horas semanales disponibles | 10–15 h (además de trabajo y universidad) | 2026-12-09 |
+| Habilidades | Técnico IT único de 3 fábricas (multinacional industrial, Catalunya): Active Directory, soporte de puesto, algo de cloud. CFGS Ciberseguridad. Cursando Ingeniería Informática | 2026-12-09 |
 | Experiencia previa en inversión / negocio | Invirtió en S&P 500 (Trade Republic); lo vendió todo al cambiarse a Revolut y no reinvirtió (venta en 2023–2024, ~100 € o menos, no declarada; revisar informe fiscal de TR). Conocimientos básicos de trading. Gastó ahorros previos en los últimos meses | 2026-12-09 |
 | Objetivos a 1, 5 y 10 años | Principal: comprar su VIVIENDA HABITUAL (confirmado). Inversión inmobiliaria, más adelante. Horizonte orientativo: al acabar el renting (~abr 2029) | 2026-12-09 |
