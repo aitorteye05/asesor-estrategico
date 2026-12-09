@@ -14,7 +14,8 @@
 | Patrimonio invertido (por clase de activo) | | |
 | Capital disponible para nuevos proyectos | 0 € (parte de cero) | 2026-12-09 |
 | Pérdida máxima asumible sin cambiar de vida | | |
+| Patrón de gasto | Ocio social (cenas, Bizums, Cabify, discotecas) + PS5 (juegos y complementos) ≈ 500–550 €/mes. Sin apuestas | 2026-12-09 |
 | Horas semanales disponibles | | |
 | Habilidades | Informática, programación, sistemas | |
-| Experiencia previa en inversión / negocio | Invirtió en S&P 500 (Trade Republic); lo vendió todo al cambiarse a Revolut y no reinvirtió (venta = ganancia/pérdida a declarar en IRPF). Conocimientos básicos de trading. Gastó ahorros previos en los últimos meses | 2026-12-09 |
-| Objetivos a 1, 5 y 10 años | Principal: entrada de un piso (no necesariamente para vivir; interés en inversión inmobiliaria). Plazo por definir | 2026-12-09 |
+| Experiencia previa en inversión / negocio | Invirtió en S&P 500 (Trade Republic); lo vendió todo al cambiarse a Revolut y no reinvirtió (venta en 2023–2024, ~100 € o menos, no declarada; revisar informe fiscal de TR). Conocimientos básicos de trading. Gastó ahorros previos en los últimos meses | 2026-12-09 |
+| Objetivos a 1, 5 y 10 años | Principal: comprar su VIVIENDA HABITUAL (confirmado). Inversión inmobiliaria, más adelante. Horizonte orientativo: al acabar el renting (~abr 2029) | 2026-12-09 |
