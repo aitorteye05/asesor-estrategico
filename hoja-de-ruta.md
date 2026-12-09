@@ -6,7 +6,8 @@ Objetivo principal: comprar la vivienda habitual (Catalunya) con margen de segur
 |---|---|---|
 | Dic 2026 (próxima nómina) | Transferencia automática de 650 €/mes a la cuenta de ahorro; tarjeta semanal para gasto variable; quitar la tarjeta de PSN | Ahorro del día 1 ≥ 650 € |
 | Dic 2026 | Abrir documento de logros con cifras | Actualizado cada mes |
-| Ene–mar 2027 | Pedir a la empresa que pague la MD-102 y aprobarla | Certificación obtenida |
+| Dic 2026 | Pedir a la empresa que pague la MD-102 y confirmar si usa Intune/Entra ID | Respuesta por escrito |
+| Feb–abr 2027 (tras exámenes de enero) | MD-102: 4–5 h/semana, examen reservado con fecha | Aprobada antes del 30-04-2027 |
 | Abr–jun 2027 | Declaración de la renta 2026 (dos pagadores: probablemente obligatoria) | Presentada; margen de 200–300 € reservado |
 | Jun 2027 | Colchón de emergencia completo | ≥ 4.000 € |
 | Jul 2027 | Créditos de la carrera | ≥ 126/240 ECTS |
