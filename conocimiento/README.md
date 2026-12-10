@@ -10,4 +10,8 @@ Cada archivo (uno por módulo o fuente) sigue este formato:
 - **Fiscalidad España:** implicaciones o contradicciones.
 
 ## Fuentes
-- Curso "Alpha Sniper" (plataforma propia, ~1.500 €, sin subtítulos). Temas: cripto, acciones, fondos indexados, cuentas de fondeo. Pendiente: índice de módulos.
+- Curso **AlphaMasters** (alphamasters.com; el usuario lo llamaba "Alpha Sniper"). ~1.500 €, plataforma propia, sin subtítulos, 30 % completado (dic 2026). Temas: cripto, acciones, fondos indexados, cuentas de fondeo.
+  - Modelo comercial: Formación + Clases en directo ESTÁNDAR (incluidas); Clases PREMIUM y Tutorías PREMIUM bloqueadas (de pago aparte). Marketing con imagen de coche deportivo.
+  - Sin opiniones independientes localizadas (búsqueda 2026-12-10).
+  - Regla: no comprar niveles PREMIUM, tutorías, señales ni pruebas de fondeo sin pasar antes por un análisis en `decisiones/`.
+  - Pendiente: índice de módulos.
