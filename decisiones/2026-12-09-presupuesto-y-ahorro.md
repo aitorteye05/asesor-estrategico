@@ -28,3 +28,9 @@ Motivo: tener el ahorro en la misma app que el gasto elimina la fricción y faci
 
 Criterio: con un saldo medio de ~2.500 € en 2027, la diferencia entre la mejor y la peor opción es de ~20–40 €/año. Manda la fricción frente al gasto, no el tipo.
 Reglas: no activar la tarjeta, no añadirla a Apple/Google Pay, no vincular la cuenta a Bizum.
+
+## Cuenta elegida: Openbank, cuenta remunerada (2026-12-11)
+- Estado: creada; pendiente de verificación de identidad (DNI nuevo el 21-12-2026).
+- Condición detectada: el 3,25 % TAE exige el código OPEN325 y activar Bizum en Openbank. Sin Bizum: 2,75 % TAE. Tras 12 meses, el tipo pasa a ser variable (el ordinario de ese momento).
+- Decisión: NO activar Bizum en Openbank. Bizum va con el número de teléfono a una sola cuenta: los Bizum de ocio pasarían a salir de la cuenta de ahorro. Coste de renunciar: ~0,5 puntos sobre ~2.500 € de media ≈ 12 €/año.
+- Revisión: dic 2027 (fin de los 12 meses): comparar el tipo ordinario y cambiar de cuenta si compensa.
