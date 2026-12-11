@@ -6,8 +6,9 @@ Objetivo principal: comprar la vivienda habitual (Catalunya) con margen de segur
 |---|---|---|
 | Dic 2026 (próxima nómina) | Transferencia automática de 650 €/mes a la cuenta de ahorro; tarjeta semanal para gasto variable; quitar la tarjeta de PSN | Ahorro del día 1 ≥ 650 € |
 | Dic 2026 | Abrir documento de logros con cifras | Actualizado cada mes |
-| 11-12-2026 | Saldo de partida: 600 € en Imagin. 290 € a Revolut (Navidad), ~60 € gasolina, 250 € se quedan en Imagin como seguridad para el renting del día 1 | Revolut sin recargas extra hasta la nómina |
-| 28–30-12-2026 | Primera nómina: mover 900 € al ahorro (650 + los 250 de seguridad); anotar neto e IRPF reales. Programar transferencias periódicas: 650 € el día 2 de cada mes (nómina 28–30, renting el día 1) y 100 € cada lunes a Revolut | Ahorro ≥ 900 € a 31-12 |
+| 11-12-2026 | Liquidez: Imagin 616 €, Revolut 56 €, Revolut remunerada 549 €. Pasar 300 € de Imagin a Revolut (Navidad: regalos 150 €, findes 75 + 75 €, gasolina). En Imagin quedan ~316 € para el renting del día 1. La remunerada de Revolut NO se toca | Sin recargas extra hasta la nómina |
+| 21–24-12-2026 | Openbank verificada: mover los 549 € de la remunerada de Revolut a Openbank | Openbank ≥ 549 € |
+| 28–30-12-2026 | Primera nómina: mover ~950 € a Openbank (650 + los ~300 de seguridad ya liberados; dejar 315 € para el renting); anotar neto e IRPF reales. Programar transferencias periódicas: 650 € el día 2 de cada mes (nómina 28–30, renting el día 1) y 100 € cada lunes a Revolut | Openbank ≈ 1.500 € a 31-12 |
 | Ene 2027 | Pedir a la empresa anterior el certificado de retenciones de 2026 (necesario para la renta con dos pagadores) | Certificado guardado |
 | Dic 2026 | Pedir a la empresa que pague la MD-102 y confirmar si usa Intune/Entra ID | Respuesta por escrito |
 | Feb–abr 2027 (tras exámenes de enero) | MD-102: 4–5 h/semana, examen reservado con fecha | Aprobada antes del 30-04-2027 |

@@ -9,10 +9,11 @@
 | Residencia fiscal | España – Catalunya (Viladecans, Baix Llobregat) | 2026-12-09 |
 | Ingresos netos mensuales y estabilidad | ~1.540–1.580 €/mes en 12 pagas (estimado; confirmar con 1ª nómina). Bruto 23.000 €/año (antes 20.000 €). Contrato indefinido desde ~nov 2026, intención de permanencia larga; sin revisión salarial pactada; abierto a ofertas | 2026-12-09 |
 | Gastos fijos mensuales | Renting Ford Puma 315 €/mes todo incluido (36 meses, desde mar/abr 2026, fin ~mar/abr 2029) + gasolina 50–70 €/mes. Vive con sus padres sin aportar. Gastos variables sin cuantificar | 2026-12-09 |
-| Colchón de emergencia (meses de gastos) | 0 € | 2026-12-09 |
+| Colchón de emergencia (meses de gastos) | 548,61 € en la cuenta remunerada de Revolut (a mover a Openbank) | 2026-12-11 |
 | Deudas (tipo, importe, interés) | Ninguna (el renting es un gasto, no una deuda, pero obliga hasta que acabe el contrato) | 2026-12-09 |
 | Patrimonio invertido (por clase de activo) | | |
-| Capital disponible para nuevos proyectos | 0 € (parte de cero) | 2026-12-09 |
+| Liquidez total (11-12-2026) | 1.221 €: Revolut principal 56 € · Revolut remunerada 549 € · Imagin 616 € (corrigió el "0 €" inicial) | 2026-12-11 |
+| Capital disponible para nuevos proyectos | 0 € (todo es colchón en construcción) | 2026-12-11 |
 | Pérdida máxima asumible sin cambiar de vida | | |
 | Patrón de gasto | Ocio social (cenas, Bizums, Cabify, discotecas) + PS5 (juegos y complementos) ≈ 500–550 €/mes. Sin apuestas | 2026-12-09 |
 | Horas semanales disponibles | 10–15 h (además de trabajo y universidad) | 2026-12-09 |
