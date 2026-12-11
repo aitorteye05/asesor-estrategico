@@ -6,7 +6,7 @@ Objetivo principal: comprar la vivienda habitual (Catalunya) con margen de segur
 |---|---|---|
 | Dic 2026 (próxima nómina) | Transferencia automática de 650 €/mes a la cuenta de ahorro; tarjeta semanal para gasto variable; quitar la tarjeta de PSN | Ahorro del día 1 ≥ 650 € |
 | Dic 2026 | Abrir documento de logros con cifras | Actualizado cada mes |
-| 11-12-2026 | Liquidez: Imagin 616 €, Revolut 56 €, Revolut remunerada 549 €. Pasar 295 € de Imagin a Revolut (Navidad: regalos 150 €, findes 75 + 75 €, gasolina). En Imagin quedan ~321 € para el renting del día 1 (317,67 €). La remunerada de Revolut NO se toca | Sin recargas extra hasta la nómina |
+| 11-12-2026 | Liquidez: Imagin 616 €, Revolut 56 €, Revolut remunerada 549 €. Pasar 290 € de Imagin a Revolut. Revolut (346 €) cubre: ChatGPT 23 € (día 14), Claude 18 € (día 23), regalos 150 €, gasolina ~50 €, findes 50 + 50 €. En Imagin quedan ~326 € para el renting del día 1 (317,67 €) e iCloud. La remunerada de Revolut NO se toca | Sin recargas extra hasta la nómina |
 | 21–24-12-2026 | Openbank verificada: mover los 549 € de la remunerada de Revolut a Openbank | Openbank ≥ 549 € |
 | 28–30-12-2026 | Primera nómina: mover ~950 € a Openbank (650 + los ~300 de seguridad ya liberados; dejar 317,67 € para el renting); anotar neto e IRPF reales. Programar transferencias periódicas: 650 € el día 2 de cada mes (nómina 28–30, renting el día 1) y 100 € cada lunes a Revolut | Openbank ≈ 1.500 € a 31-12 |
 | Ene 2027 | Pedir a la empresa anterior el certificado de retenciones de 2026 (necesario para la renta con dos pagadores) | Certificado guardado |
