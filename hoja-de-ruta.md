@@ -6,6 +6,9 @@ Objetivo principal: comprar la vivienda habitual (Catalunya) con margen de segur
 |---|---|---|
 | Dic 2026 (próxima nómina) | Transferencia automática de 650 €/mes a la cuenta de ahorro; tarjeta semanal para gasto variable; quitar la tarjeta de PSN | Ahorro del día 1 ≥ 650 € |
 | Dic 2026 | Abrir documento de logros con cifras | Actualizado cada mes |
+| 11-12-2026 | Saldo de partida: 600 € en Imagin (última nómina de la empresa anterior). Mover 250 € al ahorro al abrir la cuenta; el resto cubre hasta el 28-12 | Ahorro ≥ 250 € a 31-12 |
+| 28/29-12-2026 | Primera nómina de la empresa nueva: comprobar neto real e IRPF, y activar las transferencias periódicas (650 € ahorro y 100 €/semana a Revolut) | Neto anotado en el perfil |
+| Ene 2027 | Pedir a la empresa anterior el certificado de retenciones de 2026 (necesario para la renta con dos pagadores) | Certificado guardado |
 | Dic 2026 | Pedir a la empresa que pague la MD-102 y confirmar si usa Intune/Entra ID | Respuesta por escrito |
 | Feb–abr 2027 (tras exámenes de enero) | MD-102: 4–5 h/semana, examen reservado con fecha | Aprobada antes del 30-04-2027 |
 | Abr–jun 2027 | Declaración de la renta 2026 (dos pagadores: probablemente obligatoria) | Presentada; margen de 200–300 € reservado |
