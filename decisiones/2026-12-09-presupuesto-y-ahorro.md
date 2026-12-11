@@ -16,3 +16,15 @@
 | Revolut | Gasto variable | Transferencia periódica semanal de ~100 € desde Imagin. Bizum y PSN, desde aquí (confirmado: los Bizum ya salen de Revolut) |
 
 Motivo: tener el ahorro en la misma app que el gasto elimina la fricción y facilita "tomar prestado" del ahorro. La diferencia de tipo de interés entre cuentas (~1–2 puntos sobre 4.000 €) vale 40–80 €/año; la estructura vale mucho más.
+
+## Elección de la cuenta de ahorro (comparativa a 2026-12-11; verificar en la web de cada entidad)
+| Opción | TAE (fuente: comparadores dic-2026) | Garantía | Encaje con el perfil |
+|---|---|---|---|
+| **Openbank (Santander)**: recomendada | 3,25 % TAE, sin límite de saldo, 12 meses (Rankia, Finect) | FGD España 100k | Banco español; retiene IRPF automáticamente; en la app no hay cripto ni trading en primer plano; más adelante permite fondos indexados traspasables |
+| Trade Republic | 4,07 % TAE hasta 1-3-2027 (primeros 20k); después ~2,5 % (Kelisto, Qué.es) | FGD Alemania 100k | Mejor tipo a corto plazo, pero el ahorro queda a un toque de acciones y cripto: riesgo de conducta dado el interés por el trading |
+| Bankinter | 3 % TAE el primer año, nuevos clientes (Qué.es) | FGD España | Alternativa válida |
+| Unicaja | 2,55 % TAE hasta 50k (Rankia) | FGD España | Peor tipo, sin condiciones |
+| Revolut / Imagin | — | — | Descartadas: son la app de gasto y la de la nómina (sin fricción) |
+
+Criterio: con un saldo medio de ~2.500 € en 2027, la diferencia entre la mejor y la peor opción es de ~20–40 €/año. Manda la fricción frente al gasto, no el tipo.
+Reglas: no activar la tarjeta, no añadirla a Apple/Google Pay, no vincular la cuenta a Bizum.
