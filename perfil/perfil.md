@@ -15,6 +15,7 @@
 | Liquidez total (11-12-2026) | 1.221 €: Revolut principal 56 € · Revolut remunerada 549 € · Imagin 616 € (corrigió el "0 €" inicial) | 2026-12-11 |
 | Capital disponible para nuevos proyectos | 0 € (todo es colchón en construcción) | 2026-12-11 |
 | Pérdida máxima asumible sin cambiar de vida | | |
+| Suscripciones | Claude 18 € (día 23) · ChatGPT 23 € (día 14) · iCloud 2,99 € (día 24–25) = 43,99 €/mes. Decisión del usuario: mantener las tres (uso profesional diario). Cuenta de cargo: pendiente | 2026-12-11 |
 | Patrón de gasto | Ocio social (cenas, Bizums, Cabify, discotecas) + PS5 (juegos y complementos) ≈ 500–550 €/mes. Sin apuestas | 2026-12-09 |
 | Horas semanales disponibles | 10–15 h (además de trabajo y universidad) | 2026-12-09 |
 | Habilidades | Técnico IT único de 3 fábricas (multinacional industrial, Catalunya): Active Directory, soporte de puesto, algo de cloud. CFGS Ciberseguridad. Cursando Ingeniería Informática (96/240 ECTS; ~30 ECTS/año → fin estimado ~2031) | 2026-12-09 |
