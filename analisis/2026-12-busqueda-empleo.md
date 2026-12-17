@@ -27,3 +27,18 @@ Las grandes empresas suelen externalizar el soporte y el puesto de trabajo a con
 2. Alertas en LinkedIn, InfoJobs y Tecnoempleo: "Intune", "Microsoft 365", "Modern Workplace", "Workplace", en Barcelona, ≥ 27k.
 3. Candidaturas ya: MSF, Michael Page (administrador M365), CSA.
 4. MD-102 (feb–abr 2027) → después, inglés B2 certificado (palanca para multinacionales).
+
+## Ampliación (LinkedIn, InfoJobs y webs oficiales), 2026-12-17
+| # | Empresa | Puesto | Lugar | Salario | Nota |
+|---|---|---|---|---|---|
+| 1 | Michael Page (cliente sin nombre) | Administrador/a M365 & Azure | Barcelona, híbrido | 27–33k | Publicada el 09-12-2026 |
+| 2 | Econocom Servicios | Técnico N2 Office 365 / Azure / Intune | Palau-solità i Plegamans, 50 % teletrabajo | n/d | Indefinido; 1–2 años de experiencia; lejos de Viladecans |
+| 3 | Innova Advanced Consulting | Administrador/a junior M365 Modern Workplace | n/d | n/d | Vía join.com |
+| 4 | CSA Integració de Sistemes | Técnico/a de sistemas Microsoft | Barcelona, híbrido | n/d | LinkedIn, reciente |
+| 5 | Médicos Sin Fronteras (OCBA) | IT Support Technician | Barcelona | 31.393 € | Contratación directa; probable inglés |
+| 6 | Fhios | Técnico Intune + Android Enterprise | Barcelona, híbrido | n/d | Pide 1–2 años de Android Enterprise |
+| 7 | beside Talent (cliente final) | Técnico de sistemas (M365, Azure) | Sant Cugat | n/d | Fijo; fecha dudosa |
+| 8 | Infortec Consultores | Técnico Sistemas y Workplace | Barcelona este | n/d | Windows, macOS, Citrix |
+| 9 | Sosmatic | Técnico de sistemas M365, Entra, Intune | 100 % remoto | 27–30k | Pide 3 años (tiene 2): intentar igualmente |
+Descartadas: Blackbytes (4 años), Antal (puesto de dirección), las de Page Personnel y Avanade (antiguas).
+Sector público: borsas de tècnic auxiliar de sistemes (Sabadell), auxiliar informàtica C1 (Diputació), AMB (tècnic mitjà: requiere grado). Vía estable, pero exige preparar oposiciones: baja prioridad mientras curse el grado.
