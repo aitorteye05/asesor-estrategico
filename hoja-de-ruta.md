@@ -11,7 +11,8 @@ Objetivo principal: comprar la vivienda habitual (Catalunya) con margen de segur
 | 28–30-12-2026 | Primera nómina: mover ~950 € a Openbank (650 + los ~300 de seguridad ya liberados; dejar 317,67 € para el renting); anotar neto e IRPF reales. Programar transferencias periódicas: 650 € el día 2 de cada mes (nómina 28–30, renting el día 1) y 100 € cada lunes a Revolut | Openbank ≈ 1.500 € a 31-12 |
 | Ene 2027 | Pedir a la empresa anterior el certificado de retenciones de 2026 (necesario para la renta con dos pagadores) | Certificado guardado |
 | Dic 2026 | Pedir a la empresa que pague la MD-102 y confirmar si usa Intune/Entra ID | Respuesta por escrito |
-| Feb–abr 2027 (tras exámenes de enero) | MD-102: 4–5 h/semana, examen reservado con fecha | Aprobada antes del 30-04-2027 |
+| Feb–abr 2027 (tras exámenes de enero) | MD-102: 4–5 h/semana, examen reservado con fecha. **Si acepta el puesto de Power BI:** solo si le faltan ≤6 semanas para estar listo; si no, primero la PL-300 | Aprobada antes del 30-04-2027 |
+| Desde el mes 1 en un puesto con desplazamiento | Provisión de km del renting: apartar en Openbank lo que cueste el exceso previsto (calcularlo con el €/km del contrato y los km reales) | La factura de km de 2029 ya está ahorrada cuando llega |
 | Abr–jun 2027 | Declaración de la renta 2026 (dos pagadores: probablemente obligatoria) | Presentada; margen de 200–300 € reservado |
 | Jun 2027 | Colchón de emergencia completo | ≥ 4.000 € |
 | Jul 2027 | Créditos de la carrera | ≥ 126/240 ECTS |
