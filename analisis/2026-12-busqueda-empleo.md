@@ -59,3 +59,4 @@ Umbral revisado (por la información nueva): objetivo 27–28k; suelo 25.500 €
 
 Pendiente de la consultora: bruto exacto y parte absorbible, categoría, días de oficina, duración del proyecto, qué pasa si el cliente cancela, formación PL-300.
 Pendiente del usuario: límite de km anual del renting; motivo por el que dejó esa consultora.
+- 2026-12-18: modalidad confirmada, 2 días presenciales y 3 de teletrabajo. Estimación (suponiendo ~70 km ida y vuelta, ~46 semanas): ~6.400 km/año y ~45–50 €/mes de gasolina. Comparar con los km que hace ahora yendo a las fábricas. Preguntar por la compensación de gastos de teletrabajo (Ley 10/2021, trabajo a distancia ≥30 %).
