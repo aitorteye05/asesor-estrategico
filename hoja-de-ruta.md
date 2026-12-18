@@ -12,7 +12,8 @@ Objetivo principal: comprar la vivienda habitual (Catalunya) con margen de segur
 | Ene 2027 | Pedir a la empresa anterior el certificado de retenciones de 2026 (necesario para la renta con dos pagadores) | Certificado guardado |
 | Dic 2026 | Pedir a la empresa que pague la MD-102 y confirmar si usa Intune/Entra ID | Respuesta por escrito |
 | Feb–abr 2027 (tras exámenes de enero) | MD-102: 4–5 h/semana, examen reservado con fecha. **Si acepta el puesto de Power BI:** solo si le faltan ≤6 semanas para estar listo; si no, primero la PL-300 | Aprobada antes del 30-04-2027 |
-| Desde el mes 1 en un puesto con desplazamiento | Provisión de km del renting: apartar en Openbank lo que cueste el exceso previsto (calcularlo con el €/km del contrato y los km reales) | La factura de km de 2029 ya está ahorrada cuando llega |
+| Ene 2027 | Pedir a la compañía de renting el €/km de exceso y el precio de ampliar a 15.000 km/año. Preguntar a Unitel si paga los km entre fábricas | Respuestas por escrito |
+| Desde ene 2027 | Provisión de km del renting (ya se excede con el trabajo actual): apartar en Openbank lo que cueste el exceso previsto (calcularlo con el €/km del contrato y los km reales) | La factura de km de 2029 ya está ahorrada cuando llega |
 | Abr–jun 2027 | Declaración de la renta 2026 (dos pagadores: probablemente obligatoria) | Presentada; margen de 200–300 € reservado |
 | Jun 2027 | Colchón de emergencia completo | ≥ 4.000 € |
 | Jul 2027 | Créditos de la carrera | ≥ 126/240 ECTS |
