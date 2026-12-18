@@ -42,3 +42,10 @@ Las grandes empresas suelen externalizar el soporte y el puesto de trabajo a con
 | 9 | Sosmatic | Técnico de sistemas M365, Entra, Intune | 100 % remoto | 27–30k | Pide 3 años (tiene 2): intentar igualmente |
 Descartadas: Blackbytes (4 años), Antal (puesto de dirección), las de Page Personnel y Avanade (antiguas).
 Sector público: borsas de tècnic auxiliar de sistemes (Sabadell), auxiliar informàtica C1 (Diputació), AMB (tècnic mitjà: requiere grado). Vía estable, pero exige preparar oposiciones: baja prioridad mientras curse el grado.
+
+## Oferta recibida (2026-12-18): Power BI en Catalana Occidente, a través de la consultora anterior
+- Referencia salarial para Power BI junior en Barcelona: 22–35k (guía sectorial; con la PL-300, +2–4k); analista junior: 22–28k; mediana de Glassdoor en Barcelona: ~31,7k (muestra de 10, todos los niveles).
+- Estimación para su caso (sin experiencia en BI y a través de consultora): ~24–28k.
+- Supone un cambio de especialidad (de sistemas/M365 a datos/BI) dentro del ecosistema Microsoft.
+- Preguntas para la consultora: salario bruto, categoría del convenio, tipo de contrato y duración del proyecto, modalidad (presencial o híbrido, Sant Cugat), tecnologías (DAX, Power Query, SQL, Fabric), formación y PL-300 pagadas.
+- Umbral: no aceptar por menos de 27k.
