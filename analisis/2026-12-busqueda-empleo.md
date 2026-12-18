@@ -49,3 +49,13 @@ Sector público: borsas de tècnic auxiliar de sistemes (Sabadell), auxiliar inf
 - Supone un cambio de especialidad (de sistemas/M365 a datos/BI) dentro del ecosistema Microsoft.
 - Preguntas para la consultora: salario bruto, categoría del convenio, tipo de contrato y duración del proyecto, modalidad (presencial o híbrido, Sant Cugat), tecnologías (DAX, Power Query, SQL, Fabric), formación y PL-300 pagadas.
 - Umbral: no aceptar por menos de 27k.
+
+### Actualización oferta Power BI + Power Automate (2026-12-18)
+Datos nuevos del usuario: puesto de Power BI + Power Automate (automatizar tareas repetitivas), híbrido, indefinido con su antigua consultora (relación de confianza). Nivel: Power BI nulo; SQL y automatización, defendible. Es la rama que quiere aprender.
+
+Valoración: encaje de carrera bueno (automatización + datos dentro del ecosistema Microsoft, mejor techo salarial que soporte). Riesgos: el indefinido depende del proyecto con el cliente, no solo de la consultora; tercer cambio de empresa en poco tiempo; nuevo periodo de prueba; coste de desplazamiento y kilómetros del renting.
+
+Umbral revisado (por la información nueva): objetivo 27–28k; suelo 25.500 € solo si se cumplen las tres condiciones: categoría de convenio correcta (no E1), PL-300 pagada por la empresa y revisión salarial a 12 meses por escrito. Por debajo de 25.500 €, no.
+
+Pendiente de la consultora: bruto exacto y parte absorbible, categoría, días de oficina, duración del proyecto, qué pasa si el cliente cancela, formación PL-300.
+Pendiente del usuario: límite de km anual del renting; motivo por el que dejó esa consultora.
