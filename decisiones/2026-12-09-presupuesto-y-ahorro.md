@@ -34,3 +34,6 @@ Reglas: no activar la tarjeta, no añadirla a Apple/Google Pay, no vincular la c
 - Condición detectada: el 3,25 % TAE exige el código OPEN325 y activar Bizum en Openbank. Sin Bizum: 2,75 % TAE. Tras 12 meses, el tipo pasa a ser variable (el ordinario de ese momento).
 - Decisión: NO activar Bizum en Openbank. Bizum va con el número de teléfono a una sola cuenta: los Bizum de ocio pasarían a salir de la cuenta de ahorro. Coste de renunciar: ~0,5 puntos sobre ~2.500 € de media ≈ 12 €/año.
 - Revisión: dic 2027 (fin de los 12 meses): comparar el tipo ordinario y cambiar de cuenta si compensa.
+
+## Estado Openbank (2026-12-27)
+DNI renovado el lunes 21-12. Cuenta de Openbank creada de nuevo y en revisión. Si al cobrar la nómina (28–30-12) no está verificada: la nómina se queda en Imagin; a Revolut solo los 100 € de la semana; el día que se verifique, mover de una vez los ~950 € + el saldo de la remunerada de Revolut.
