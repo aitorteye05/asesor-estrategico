@@ -26,3 +26,6 @@
 - Dejó su antigua consultora porque el proyecto (ITnow) era repetitivo. El puesto actual tampoco le deja tocar lo que le interesa.
 - Le interesa la rama de automatización y datos (Power BI, Power Automate). Tiene oferta de su antigua consultora para Catalana Occidente (híbrido, indefinido; salario pendiente).
 - Prefiere terminar la MD-102 antes de la PL-300. Condicionado a la oferta: ver hoja de ruta.
+
+## Preferencias de inversión (2026-12-27)
+- Quiere, una vez tenga el colchón, una cartera de dividendos que pague los 12 meses, reinvirtiendo todo; caprichos más adelante.

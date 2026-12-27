@@ -18,6 +18,7 @@ Objetivo principal: comprar la vivienda habitual (Catalunya) con margen de segur
 | Jun 2027 | Colchón de emergencia completo | ≥ 4.000 € |
 | Jul 2027 | Créditos de la carrera | ≥ 126/240 ECTS |
 | Jul 2027 → | Lo que exceda del colchón va al fondo de entrada (cuenta remunerada / letras / monetario) | Saldo del fondo de entrada |
+| Jul 2027 → (colchón ≥ 4.000 €) | Propuesta pendiente de decidir: 50 €/mes a un fondo indexado global para aprender; bloque de dividendos (máx. 20 %) solo a partir de ~5.000 € invertidos. Ver analisis/2026-12-investigacion-bolsa-dividendos.md | Aportación mensual sin fallos |
 | Sep–dic 2027 | Revisión salarial con datos y mercado contrastado; si no llega a ~26–28k, buscar fuera activamente | Bruto ≥ 26k a dic 2027 |
 | 2028 | Último cambio de empresa razonable antes de comprar (los bancos valoran la antigüedad y haber superado el periodo de prueba) | Contrato indefinido estable a dic 2028 |
 | 2028 | AZ-104 o SC-300 | Certificación obtenida |
