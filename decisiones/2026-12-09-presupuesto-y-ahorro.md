@@ -38,3 +38,4 @@ Reglas: no activar la tarjeta, no añadirla a Apple/Google Pay, no vincular la c
 ## Estado Openbank (2026-12-27)
 DNI renovado el lunes 21-12. Cuenta de Openbank creada de nuevo y en revisión. Si al cobrar la nómina (28–30-12) no está verificada: la nómina se queda en Imagin; a Revolut solo los 100 € de la semana; el día que se verifique, mover de una vez los ~950 € + el saldo de la remunerada de Revolut.
 - 2026-12-27: Openbank activa. Tipo mostrado: 3,20 % TIN (≈3,25 % TAE con liquidación mensual), que es el tipo promocional. Hay que confirmar en las condiciones si exige activar Bizum (la decisión era no activarlo) y cuándo vence. Bizum y tarjeta: no activar.
+- 2026-12-27: sin código ni Bizum, la cuenta tiene dos productos: cuenta corriente y cuenta remunerada (3,20 % TIN). El ahorro va en la remunerada; la corriente solo sirve de paso si la remunerada no admite transferencias externas. Falta comprobar en las condiciones cuánto dura el tipo y si hay saldo máximo.
