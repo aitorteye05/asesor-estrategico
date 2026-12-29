@@ -66,7 +66,7 @@ Método: extractos de buscador. LinkedIn y los portales no se pueden abrir desde
 
 | Prioridad | Empresa | Puesto | Lugar | Salario | Nota |
 |---|---|---|---|---|---|
-| 1 | Inkoova | Desarrollador/a Junior Power Platform | n/d | 25–28k | CV y carta ya preparados; envío sin confirmar |
+| 1 | Inkoova | Desarrollador/a Junior Power Platform | n/d | 25–28k | Candidatura enviada. Respuesta después de Navidad |
 | 2 | Ambit Iberia | Junior PowerPlatform Developer (pharma) | Sant Cugat, mín. 2 días de oficina | n/d | Pide exposición inicial, no experiencia; ~80 días; inglés sin confirmar |
 | 3 | Michael Page | Administrador/a MO365 & Azure | Barcelona, híbrido | 27–33k | Actualizada el 09-12-2026; experiencia e inglés sin confirmar |
 | 4 | BABEL | Power Platform Developer (junior a senior) | Barcelona, 2-3 días | n/d | 17-09-2026 |
@@ -76,3 +76,9 @@ Método: extractos de buscador. LinkedIn y los portales no se pueden abrir desde
 Descartadas: Second Window (una versión pide inglés C1), Seltime (3-5 años), UST, BIP y PwC (Madrid), Minsait (senior).
 Corrección: la de Innova "administrador junior M365" (n.º 3 de la lista del 17-12) no aparece ahora; lo localizado pide 3-5 años.
 CSA Associats (soporte M365/Intune): ~165 días, probablemente cerrada.
+
+### Estado (2026-12-29)
+- Inkoova es la antigua consultora: esta candidatura y la vacante de Catalana Occidente dependen de la misma empresa. Cuentan como una sola vía, no como dos.
+- Su antiguo jefe lo mirará después de Navidad. Escribirle el lunes 11-01-2027 si no ha dicho nada.
+- Objetivo hasta entonces: 3 candidaturas fuera de Inkoova (Michael Page, Ambit, BABEL).
+- Carencia común: ningún proyecto de Power Platform que enseñar.
