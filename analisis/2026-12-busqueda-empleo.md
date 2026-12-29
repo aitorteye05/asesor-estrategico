@@ -82,3 +82,17 @@ CSA Associats (soporte M365/Intune): ~165 días, probablemente cerrada.
 - Su antiguo jefe lo mirará después de Navidad. Escribirle el lunes 11-01-2027 si no ha dicho nada.
 - Objetivo hasta entonces: 3 candidaturas fuera de Inkoova (Michael Page, Ambit, BABEL).
 - Carencia común: ningún proyecto de Power Platform que enseñar.
+
+## Ofertas abiertas y leídas en la web original (2026-12-29)
+El entorno "asesor-estrategico" ya permite abrir Tecnoempleo, Ambit y Raona. LinkedIn sigue sin acceso.
+
+| Prioridad | Oferta | Requisito de experiencia | Salario | Inscritos | Valoración |
+|---|---|---|---|---|---|
+| - | Inkoova, Power Platform Junior | 1 año | 25-28k | 79 | Enviada. Sigue activa (actualizada el 29-12) |
+| 1 | Raona, Microsoft 365, SharePoint & Digital Workplace | No fija años | n/d | n/d | Bolsa de talento; indefinido, híbrido o remoto, certificaciones Microsoft |
+| 2 | HAYS, Técnico de sistemas y redes (Barcelona) | 2 años | n/d | 35 | Cumple casi todo (M365, AD, Fortinet); no es automatización |
+| 3 | Arelance, Desarrollador/a Power Platform (100 % remoto) | 2 años de Power Platform | 24-39k | 111 | No cumple el requisito: intentar solo con un proyecto que enseñar |
+
+Cerradas: Ambit Junior PowerPlatform, BABEL (17-09), Raona Junior Power Platform (retirada).
+Descartadas tras leerlas: Michael Page MO365 & Azure (más de 5 años), Michael Page Workplace Engineer (3 años e inglés avanzado), Michael Page Interim (temporal, 5 años), Sosmatic L3 (Ubuntu imprescindible, más de 3 años), Oxon (Madrid, 3-6 años), Ambit Copilot Studio (2 años y experiencia práctica en Copilot Studio).
+Corrección: la de Michael Page se había puntuado como encaje alto sin leer los requisitos.
