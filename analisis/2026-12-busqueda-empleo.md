@@ -60,3 +60,19 @@ Umbral revisado (por la información nueva): objetivo 27–28k; suelo 25.500 €
 Pendiente de la consultora: bruto exacto y parte absorbible, categoría, días de oficina, duración del proyecto, qué pasa si el cliente cancela, formación PL-300.
 Pendiente del usuario: límite de km anual del renting; motivo por el que dejó esa consultora.
 - 2026-12-18: modalidad confirmada, 2 días presenciales y 3 de teletrabajo. Estimación (suponiendo ~70 km ida y vuelta, ~46 semanas): ~6.400 km/año y ~45–50 €/mes de gasolina. Comparar con los km que hace ahora yendo a las fábricas. Preguntar por la compensación de gastos de teletrabajo (Ley 10/2021, trabajo a distancia ≥30 %).
+
+## Búsqueda M365 / Intune / Power Platform (2026-12-29)
+Método: extractos de buscador. LinkedIn y los portales no se pueden abrir desde este entorno, así que la vigencia NO está comprobada en ninguna.
+
+| Prioridad | Empresa | Puesto | Lugar | Salario | Nota |
+|---|---|---|---|---|---|
+| 1 | Inkoova | Desarrollador/a Junior Power Platform | n/d | 25–28k | CV y carta ya preparados; envío sin confirmar |
+| 2 | Ambit Iberia | Junior PowerPlatform Developer (pharma) | Sant Cugat, mín. 2 días de oficina | n/d | Pide exposición inicial, no experiencia; ~80 días; inglés sin confirmar |
+| 3 | Michael Page | Administrador/a MO365 & Azure | Barcelona, híbrido | 27–33k | Actualizada el 09-12-2026; experiencia e inglés sin confirmar |
+| 4 | BABEL | Power Platform Developer (junior a senior) | Barcelona, 2-3 días | n/d | 17-09-2026 |
+| 5 | knowmad mood | Power Platform Developer | Sant Cugat, 2 días | 22–28k | Un anuncio la marca junior; otro pide 2 años; pide inglés |
+| 6 | Raona | Junior Power Platform / Power BI Junior | Barcelona, híbrido | n/d | Anuncios de ~430 y ~224 días: candidatura espontánea |
+
+Descartadas: Second Window (una versión pide inglés C1), Seltime (3-5 años), UST, BIP y PwC (Madrid), Minsait (senior).
+Corrección: la de Innova "administrador junior M365" (n.º 3 de la lista del 17-12) no aparece ahora; lo localizado pide 3-5 años.
+CSA Associats (soporte M365/Intune): ~165 días, probablemente cerrada.
