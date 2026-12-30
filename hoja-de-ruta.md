@@ -14,7 +14,7 @@ Objetivo principal: comprar la vivienda habitual (Catalunya) con margen de segur
 | Feb–abr 2027 (tras exámenes de enero) | MD-102: 4–5 h/semana, examen reservado con fecha. **Si acepta el puesto de Power BI:** solo si le faltan ≤6 semanas para estar listo; si no, primero la AB-410 (Intelligent Applications Builder Associate; sustituye a la PL-200). Después, AB-400 (Developer) o PL-300 | Aprobada antes del 30-04-2027 |
 | Ene 2027 | Pedir a la compañía de renting el €/km de exceso y el precio de ampliar a 15.000 km/año. Preguntar a Unitel si paga los km entre fábricas | Respuestas por escrito |
 | Desde ene 2027 | Provisión de km del renting (ya se excede con el trabajo actual): apartar en Openbank lo que cueste el exceso previsto (calcularlo con el €/km del contrato y los km reales) | La factura de km de 2029 ya está ahorrada cuando llega |
-| Abr–jun 2027 | Declaración de la renta 2026 (dos pagadores: probablemente obligatoria) | Presentada; margen de 200–300 € reservado |
+| Abr–jun 2027 | Declaración de la renta 2026 (dos pagadores: probablemente obligatoria) | Presentada; 500 € reservados en Openbank (estimación: 400–700 € a pagar) |
 | Jun 2027 | Colchón de emergencia completo | ≥ 4.000 € |
 | Jul 2027 | Créditos de la carrera | ≥ 126/240 ECTS |
 | Jul 2027 → | Lo que exceda del colchón va al fondo de entrada (cuenta remunerada / letras / monetario) | Saldo del fondo de entrada |

@@ -47,3 +47,7 @@ DNI renovado el lunes 21-12. Cuenta de Openbank creada de nuevo y en revisión. 
 - Mover también la remunerada de Revolut (~259 €, sin confirmar) a Openbank.
 - Programar: 650 € cada día 2 desde febrero; 100 € cada lunes a Revolut desde el 04-01-2027.
 - Vigilar: la empresa pudo calcular el IRPF solo con lo cobrado en 2026, así que la retención puede ser muy baja y subir en enero. En ese caso, la renta de 2026 puede salir a pagar varios cientos de euros.
+- Neto: 1.696,25 €. Con 23.000 €/12 y un 6,50 % de Seguridad Social, equivale exactamente a un 5 % de IRPF (cálculo; falta verlo en la nómina).
+- Traspaso resultante: 47,22 + 1.696,25 + 98 − 910 = 931 € → 930 € a Openbank. Con la remunerada de Revolut (~259 €): ~1.190 € a 31-12.
+- Desde enero: neto estimado ~1.540 €. Se mantiene el ahorro de 650 € y "Compras y otros" baja de 112,33 a 92,33 €.
+- Renta 2026: estimación aproximada de 400–700 € a pagar (dos pagadores con retención baja). Reservar 500 € dentro de Openbank; no cuentan como colchón.
