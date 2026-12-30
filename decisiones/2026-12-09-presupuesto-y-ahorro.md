@@ -39,3 +39,11 @@ Reglas: no activar la tarjeta, no añadirla a Apple/Google Pay, no vincular la c
 DNI renovado el lunes 21-12. Cuenta de Openbank creada de nuevo y en revisión. Si al cobrar la nómina (28–30-12) no está verificada: la nómina se queda en Imagin; a Revolut solo los 100 € de la semana; el día que se verifique, mover de una vez los ~950 € + el saldo de la remunerada de Revolut.
 - 2026-12-27: Openbank activa. Tipo mostrado: 3,20 % TIN (≈3,25 % TAE con liquidación mensual), que es el tipo promocional. Hay que confirmar en las condiciones si exige activar Bizum (la decisión era no activarlo) y cuándo vence. Bizum y tarjeta: no activar.
 - 2026-12-27: sin código ni Bizum, la cuenta tiene dos productos: cuenta corriente y cuenta remunerada (3,20 % TIN). El ahorro va en la remunerada; la remunerada tiene IBAN propio, así que la transferencia de Imagin va directa a ella; la corriente queda a 0 €. Falta comprobar en las condiciones cuánto dura el tipo y si hay saldo máximo.
+
+## Primera nómina (2026-12-30)
+- Cobrada la nómina, más un aguinaldo de 98 €. Neto e IRPF: pendientes de anotar.
+- Corrección: los ~950–1.000 € previstos para Openbank contaban con ~326 € de Imagin que se gastaron en diciembre. Esta nómina tiene que cubrir todo enero.
+- Regla para este traspaso: saldo de Imagin − 910 € (renting 317,67 € + 592 € del presupuesto de enero) → Openbank remunerada. Aguinaldo entero al ahorro.
+- Mover también la remunerada de Revolut (~259 €, sin confirmar) a Openbank.
+- Programar: 650 € cada día 2 desde febrero; 100 € cada lunes a Revolut desde el 04-01-2027.
+- Vigilar: la empresa pudo calcular el IRPF solo con lo cobrado en 2026, así que la retención puede ser muy baja y subir en enero. En ese caso, la renta de 2026 puede salir a pagar varios cientos de euros.
