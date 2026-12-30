@@ -51,3 +51,10 @@ DNI renovado el lunes 21-12. Cuenta de Openbank creada de nuevo y en revisión. 
 - Traspaso resultante: 47,22 + 1.696,25 + 98 − 910 = 931 € → 930 € a Openbank. Con la remunerada de Revolut (~259 €): ~1.190 € a 31-12.
 - Desde enero: neto estimado ~1.540 €. Se mantiene el ahorro de 650 € y "Compras y otros" baja de 112,33 a 92,33 €.
 - Renta 2026: estimación aproximada de 400–700 € a pagar (dos pagadores con retención baja). Reservar 500 € dentro de Openbank; no cuentan como colchón.
+
+## Cierre de diciembre (2026-12-30)
+- Traspasos a Openbank hechos, según el usuario: 930 € (Imagin) + 258,86 € (Revolut) = 1.188,86 €. Llegada a la cuenta remunerada: por confirmar.
+- Quedan: Imagin 909,87 € (renting + enero) y Revolut 82,50 € (hasta el lunes 04-01).
+- Total: 2.181,23 €, frente a 1.221,44 € el 11-12.
+- Colchón real: 688,86 € (sin los 500 € de la renta). Previsión: 3.939 € el 02-06-2027 y 4.589 € el 02-07-2027.
+- Traspasos programados (100 € los lunes, 650 € el día 2 desde febrero): por confirmar.
