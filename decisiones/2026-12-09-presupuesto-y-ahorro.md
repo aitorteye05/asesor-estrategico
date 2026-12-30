@@ -58,3 +58,10 @@ DNI renovado el lunes 21-12. Cuenta de Openbank creada de nuevo y en revisión. 
 - Total: 2.181,23 €, frente a 1.221,44 € el 11-12.
 - Colchón real: 688,86 € (sin los 500 € de la renta). Previsión: 3.939 € el 02-06-2027 y 4.589 € el 02-07-2027.
 - Traspasos programados (100 € los lunes, 650 € el día 2 desde febrero): por confirmar.
+
+## Enero de 2027 con el viaje a Bali (1–12 de enero)
+- Presupuesto del viaje: 200 € (100 € en efectivo + 100 € en Revolut). Salen de los 100 € semanales del 4 y del 11 de enero, que no se envían.
+- Reparto de los 592,20 € de enero: Bali 200 €, suscripciones 44 €, gasolina 45 €, y 100 € a Revolut los días 13, 18 y 25. Margen: ~3 €.
+- El traspaso automático de 100 € cada lunes empieza el 18-01, no el 04-01.
+- Revolut hasta el viaje: 82,50 € para cena (25), pádel (13) y Nochevieja (máx. 35).
+- Openbank no se toca.

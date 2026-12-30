@@ -79,7 +79,7 @@ CSA Associats (soporte M365/Intune): ~165 días, probablemente cerrada.
 
 ### Estado (2026-12-29)
 - Inkoova es la antigua consultora: esta candidatura y la vacante de Catalana Occidente dependen de la misma empresa. Cuentan como una sola vía, no como dos.
-- Su antiguo jefe lo mirará después de Navidad. Escribirle el lunes 11-01-2027 si no ha dicho nada.
+- Su antiguo jefe lo mirará después de Navidad. Escribirle el miércoles 13-01-2027 si no ha dicho nada (vuelve de viaje el 12).
 - Objetivo hasta entonces: 3 candidaturas fuera de Inkoova (Michael Page, Ambit, BABEL).
 - Carencia común: ningún proyecto de Power Platform que enseñar.
 
