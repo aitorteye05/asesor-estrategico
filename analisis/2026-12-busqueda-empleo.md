@@ -96,3 +96,18 @@ El entorno "asesor-estrategico" ya permite abrir Tecnoempleo, Ambit y Raona. Lin
 Cerradas: Ambit Junior PowerPlatform, BABEL (17-09), Raona Junior Power Platform (retirada).
 Descartadas tras leerlas: Michael Page MO365 & Azure (más de 5 años), Michael Page Workplace Engineer (3 años e inglés avanzado), Michael Page Interim (temporal, 5 años), Sosmatic L3 (Ubuntu imprescindible, más de 3 años), Oxon (Madrid, 3-6 años), Ambit Copilot Studio (2 años y experiencia práctica en Copilot Studio).
 Corrección: la de Michael Page se había puntuado como encaje alto sin leer los requisitos.
+
+## Ofertas nuevas, abiertas y leídas (2026-12-30)
+LinkedIn ya se puede leer desde este entorno (sin sesión; limita las peticiones seguidas). InfoJobs y Glassdoor bloquean el acceso automático.
+
+| Prioridad | Oferta | Requisitos | Salario | Solicitudes | Valoración |
+|---|---|---|---|---|---|
+| 1 | [BlueStar, Jr IT & Cybersecurity Specialist](https://es.linkedin.com/jobs/view/jr-it-cybersecurity-specialist-at-bluestar-emea-4505370756) (Sabadell) | Inglés B2; 1-2 años solo valorables | n/d | Publicada hace 3 h | Mejor encaje: M365, Entra ID, Intune y ciberseguridad. En contra: km y el inglés (tiene B1) |
+| 2 | [PrimeIT, Power Apps Developer](https://es.linkedin.com/jobs/view/power-apps-developer-at-primeit-espa%C3%B1a-4505160724) (área de Barcelona) | Junior con práctica en Power Apps; Business Central | 24-30k | 40 | Es la rama que quiere; le falta la práctica |
+| 3 | [BDO, Workplace Engineer N2](https://es.linkedin.com/jobs/view/workplace-engineer-n2-at-bdo-abogados-4504569729) (Barcelona) | 2-3 años, Intune, PowerShell, inglés alto | n/d | 87 | Encaje técnico alto; el inglés es el obstáculo |
+| 4 | [ASSA ABLOY, Junior IT Support](https://es.linkedin.com/jobs/view/junior-it-support-technician-at-assa-abloy-group-4501601425) (Cornellà) | 1-3 años, inglés | 25.000 € | 93 | Cerca de casa, pero es primera línea y está por debajo del suelo de 25.500 € |
+
+Siguen abiertas: Inkoova, HAYS (39 inscritos, hasta 2 días de teletrabajo) y Raona.
+Sin poder abrir: Seidor "Microsoft 365 & Power Platform Engineer" (LinkedIn limitó el acceso).
+Descartadas tras leerlas: Michael Page IT Applications Support y Solutions Service Engineer (inglés fluido; la segunda pide grado), Baoss y Serem (inglés C1, 2-3 años de BI), Deloitte Automatización (más de 4 años), Devoteam Data & BI Junior (Terrassa, pide experiencia en Power BI y Snowflake), Sermicro Onsite (temporal), Sosmatic soporte (21-24k), InnoIT (experiencia en Dataverse e inglés).
+Conclusión: el inglés (B1) limita más que los años de experiencia. Lo piden 3 de las 4 ofertas nuevas.
